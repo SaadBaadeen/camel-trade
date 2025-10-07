@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>صفحة المزايدة</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <script defer src="app.js"></script>
+    <meta name="color-scheme" content="light only" />
+    <style>
+        .bid-card { max-width: 700px; margin: 0 auto; background:#f8f9fa; padding:1.5rem; border-radius:10px; }
+        .bid-row { display:flex; gap:1rem; margin-top:1rem; }
+        .bid-row input { flex:1; padding:.8rem 1rem; border:1px solid #ddd; border-radius:8px; }
+    </style>
+</head>
+<body>
+<header>
+    <nav>
+        <div class="logo">🐪 منصة تداول الإبل</div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="browse.html">تصفح الإبل</a></li>
+            <li><a href="auctions.html">المزادات</a></li>
+            <li><a href="services.html">الخدمات</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="auth-buttons">
+            <a href="login.html" class="btn btn-secondary">تسجيل الدخول</a>
+            <a href="register.html" class="btn btn-primary">إنشاء حساب</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>زايد الآن</h1>
+    <p>ادخل قيمتك للمزايدة</p>
+</section>
+
+<div class="container">
+    <div class="bid-card">
+        <div class="listing-title">مزاد العنود الأصيل</div>
+        <div class="listing-price">السعر الحالي: 25,000 ريال</div>
+        <div class="listing-details" style="margin-top:.75rem;"><span>مزايدون: 12</span><span>الوقت المتبقي: 1:58</span></div>
+        <div class="bid-row">
+            <input type="number" min="1" placeholder="ضع عرضك (بالريال)"/>
+            <button class="btn btn-primary" type="button">تأكيد المزايدة</button>
+        </div>
+    </div>
+    
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="logo" style="color: white; margin-bottom: 1rem;">🐪 منصة تداول الإبل</div>
+        <div class="footer-links">
+            <a href="about.html">من نحن</a>
+            <a href="terms.html">الشروط والأحكام</a>
+            <a href="privacy.html">سياسة الخصوصية</a>
+            <a href="faq.html">الأسئلة الشائعة</a>
+            <a href="contact.html">اتصل بنا</a>
+        </div>
+        <p style="margin-top: 2rem; opacity: 0.7;">© 2025 منصة تداول الإبل</p>
+    </div>
+    
+</footer>
+</body>
+</html>
+
+

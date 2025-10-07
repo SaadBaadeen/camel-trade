@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>تصفح الإبل</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <script defer src="app.js"></script>
+    <meta name="color-scheme" content="light only" />
+    <style>
+        .filters { display:flex; gap: .75rem; flex-wrap: wrap; margin: 1rem 0; }
+        .filters input, .filters select { padding: .6rem .9rem; border:1px solid #ddd; border-radius: 8px; }
+    </style>
+    <script>
+        function applyFilters(event){
+            if(event) event.preventDefault();
+            const q = (document.getElementById('q').value||'').trim().toLowerCase();
+            const cards = document.querySelectorAll('.listing-card');
+            cards.forEach(c=>{
+                const text = c.innerText.toLowerCase();
+                c.style.display = text.includes(q) ? '' : 'none';
+            });
+        }
+        document.addEventListener('DOMContentLoaded',()=>{
+            document.getElementById('q').addEventListener('input', applyFilters);
+        });
+    </script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐪 منصة تداول الإبل</div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="browse.html">تصفح الإبل</a></li>
+                <li><a href="auctions.html">المزادات</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-secondary">تسجيل الدخول</a>
+                <a href="register.html" class="btn btn-primary">إنشاء حساب</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>تصفح الإبل</h1>
+        <p>ابحث باستخدام المرشحات للوصول إلى الإبل المناسبة</p>
+        <form class="search-box" onsubmit="applyFilters(event)">
+            <input id="q" name="q" type="text" placeholder="نوع، عمر، منطقة..." />
+            <button type="submit">بحث</button>
+        </form>
+    </section>
+
+    <div class="container">
+        <div class="section-header">
+            <h2>قائمة الإبل</h2>
+            <p>نتائج البحث وعينات معروضة</p>
+        </div>
+        <div class="listings-grid">
+            <div class="listing-card">
+                <div class="listing-image">🐪</div>
+                <div class="listing-content">
+                    <div class="listing-title">ناقة مجاهيم</div>
+                    <div class="listing-price">42,000 ريال</div>
+                    <div class="listing-details"><span>4 سنوات</span><span>الدمام</span></div>
+                    <a class="badge" href="bid.html">متاح للبيع</a>
+                </div>
+            </div>
+            <div class="listing-card">
+                <div class="listing-image">🐫</div>
+                <div class="listing-content">
+                    <div class="listing-title">فحل شقح</div>
+                    <div class="listing-price">89,000 ريال</div>
+                    <div class="listing-details"><span>6 سنوات</span><span>الرياض</span></div>
+                    <span class="badge badge-auction">في المزاد</span>
+                </div>
+            </div>
+        </div>
+        <div style="text-align:center; margin-top: 2rem;">
+            <a class="btn btn-primary" href="browse-all.html">عرض المزيد</a>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white; margin-bottom: 1rem;">🐪 منصة تداول الإبل</div>
+            <div class="footer-links">
+                <a href="about.html">من نحن</a>
+                <a href="terms.html">الشروط والأحكام</a>
+                <a href="privacy.html">سياسة الخصوصية</a>
+                <a href="faq.html">الأسئلة الشائعة</a>
+                <a href="contact.html">اتصل بنا</a>
+            </div>
+            <p style="margin-top: 2rem; opacity: 0.7;">© 2025 منصة تداول الإبل</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+

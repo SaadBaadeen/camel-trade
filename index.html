@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>منصة تداول الإبل - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <meta name="color-scheme" content="light only" />
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🐪 منصة تداول الإبل</div>
+            <ul class="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="browse.html">تصفح الإبل</a></li>
+                <li><a href="auctions.html">المزادات</a></li>
+                <li><a href="services.html">الخدمات</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-secondary">تسجيل الدخول</a>
+                <a href="register.html" class="btn btn-primary">إنشاء حساب</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>منصة تداول الإبل الرقمية</h1>
+        <p>بيع وشراء الإبل بكل أمان وشفافية - موثوقية وحوكمة رقمية</p>
+
+        <form class="search-box" action="browse.html" method="get">
+            <input name="q" type="text" placeholder="ابحث عن الإبل حسب النوع، العمر، المنطقة..." />
+            <button type="submit">بحث</button>
+        </form>
+    </section>
+
+    <div class="container">
+        <section id="services">
+            <div class="section-header">
+                <h2>خدماتنا</h2>
+                <p>نقدم مجموعة متكاملة من الخدمات لتسهيل عمليات التداول</p>
+            </div>
+
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>بيع وشراء مباشر</h3>
+                    <p>عرض وشراء الإبل بشكل مباشر مع ضمان الحقوق</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚖️</div>
+                    <h3>مزادات إلكترونية</h3>
+                    <p>مزادات علنية منظمة وشفافة بالكامل</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚛</div>
+                    <h3>خدمات النقل</h3>
+                    <p>ناقلات معتمدة مع تأمين شامل</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧬</div>
+                    <h3>توثيق السلالات</h3>
+                    <p>إثبات السلالات وراثياً وإصدار هوية رقمية</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>التأمين الصحي</h3>
+                    <p>تأمين طبي خاص للإبل النادرة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌾</div>
+                    <h3>الأعلاف والمنتجات</h3>
+                    <p>بيع وشراء الأعلاف بكل موثوقية</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="browse">
+            <div class="section-header">
+                <h2>الإبل المعروضة</h2>
+                <p>أحدث الإبل المعروضة للبيع والمزاد</p>
+            </div>
+
+            <div class="listings-grid">
+                <div class="listing-card">
+                    <div class="listing-image">🐪</div>
+                    <div class="listing-content">
+                        <div class="listing-title">ناقة وضحاء أصيلة</div>
+                        <div class="listing-price">50,000 ريال</div>
+                        <div class="listing-details">
+                            <span>العمر: 5 سنوات</span>
+                            <span>الموقع: الرياض</span>
+                        </div>
+                        <span class="badge">متاح للبيع</span>
+                    </div>
+                </div>
+
+                <div class="listing-card">
+                    <div class="listing-image">🐫</div>
+                    <div class="listing-content">
+                        <div class="listing-title">فحل مجاهيم نادر</div>
+                        <div class="listing-price">120,000 ريال</div>
+                        <div class="listing-details">
+                            <span>العمر: 7 سنوات</span>
+                            <span>الموقع: القصيم</span>
+                        </div>
+                        <span class="badge badge-auction">في المزاد</span>
+                    </div>
+                </div>
+
+                <div class="listing-card">
+                    <div class="listing-image">🐪</div>
+                    <div class="listing-content">
+                        <div class="listing-title">ناقة صفراء معتمدة</div>
+                        <div class="listing-price">35,000 ريال</div>
+                        <div class="listing-details">
+                            <span>العمر: 3 سنوات</span>
+                            <span>الموقع: الشرقية</span>
+                        </div>
+                        <span class="badge">متاح للبيع</span>
+                    </div>
+                </div>
+
+                <div class="listing-card">
+                    <div class="listing-image">🐫</div>
+                    <div class="listing-content">
+                        <div class="listing-title">فحل شعل سوداني</div>
+                        <div class="listing-price">75,000 ريال</div>
+                        <div class="listing-details">
+                            <span>العمر: 6 سنوات</span>
+                            <span>الموقع: حائل</span>
+                        </div>
+                        <span class="badge badge-auction">في المزاد</span>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="browse-all.html" class="btn btn-primary">عرض المزيد</a>
+            </div>
+        </section>
+
+        <section id="auctions">
+            <div class="section-header">
+                <h2>المزادات النشطة</h2>
+                <p>شارك في المزادات الحية واحصل على أفضل العروض</p>
+            </div>
+
+            <div class="listings-grid">
+                <div class="listing-card">
+                    <div class="listing-image">🐪</div>
+                    <div class="listing-content">
+                        <div class="listing-title">مزاد العنود الأصيل</div>
+                        <div class="listing-price">25,000 ريال</div>
+                        <div class="listing-details">
+                            <span>عدد المزايدين: 12</span>
+                            <span>ينتهي خلال: 2 ساعة</span>
+                        </div>
+                        <div style="margin-top: 1rem;">
+                            <a href="bid.html" class="btn btn-primary" style="width: 100%;">زايد الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo" style="color: white; margin-bottom: 1rem;">🐪 منصة تداول الإبل</div>
+            <p>منصة رقمية موثوقة لتداول الإبل في المملكة العربية السعودية</p>
+
+            <div class="footer-links">
+                <a href="about.html">من نحن</a>
+                <a href="terms.html">الشروط والأحكام</a>
+                <a href="privacy.html">سياسة الخصوصية</a>
+                <a href="faq.html">الأسئلة الشائعة</a>
+                <a href="contact.html">اتصل بنا</a>
+            </div>
+
+            <p style="margin-top: 2rem; opacity: 0.7;">© 2025 منصة تداول الإبل. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
+
